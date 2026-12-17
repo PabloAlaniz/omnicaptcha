@@ -1,0 +1,10 @@
+{
+  "name": "omnicaptcha-svgcaptcha-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic svg-captcha dataset generator.",
+  "dependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "svg-captcha": "1.4.0"
+  }
+}

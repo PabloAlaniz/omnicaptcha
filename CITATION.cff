@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "omnicaptcha"
+abstract: "A research toolkit for training and evaluating text-CAPTCHA recognizers on several open-source generators, with one shared architecture and pipeline."
+type: software
+authors:
+  - family-names: "Alaniz"
+    given-names: "Pablo"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/PabloAlaniz/omnicaptcha"

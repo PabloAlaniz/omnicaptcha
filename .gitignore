@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Generated datasets, training runs and model weights are reproducible
+# artefacts and never committed.
+/data/
+/runs/
+/weights/
+
+# PHP generator dependencies are installed inside the Docker image.
+vendor/
+composer.lock
+
+# Node generator dependencies are installed inside the Docker image; the
+# lockfile is committed, the modules are not.
+node_modules/
+
+.DS_Store
+.idea/
+.vscode/
