@@ -1,5 +1,5 @@
 # Reproducible dchest/captcha image generator.
-FROM golang:1.23-alpine AS build
+FROM golang:1.27-alpine AS build
 ARG DCHEST_VERSION=v1.1.0
 WORKDIR /src
 COPY main.go .
