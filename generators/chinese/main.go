@@ -6,6 +6,11 @@
 //
 // Each image is written as "<index>_<code>.png" and listed in "labels.csv"
 // (columns: filename,label) inside the output directory.
+
+// Since Go 1.24 rand.Seed does nothing unless this setting is off, and the
+// library can only be made reproducible by seeding the global source.
+//
+//go:debug randseednop=0
 package main
 
 import (
